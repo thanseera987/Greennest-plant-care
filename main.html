@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenNest – Plant Care App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>🌿 GreenNest</h1>
+    <p>Smart Plant Care & Watering Reminder</p>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Add Plant -->
+    <section class="card">
+      <h2>Add New Plant</h2>
+
+      <label>Plant Name</label>
+      <input type="text" id="plantName" placeholder="e.g. Aloe Vera" />
+
+      <label>Water Schedule</label>
+      <select id="waterSchedule">
+        <option value="">Select schedule</option>
+        <option value="Daily">Daily</option>
+        <option value="Every 2 Days">Every 2 Days</option>
+        <option value="Weekly">Weekly</option>
+      </select>
+
+      <button onclick="addPlant()">Add Plant</button>
+    </section>
+
+    <!-- Plant List -->
+    <section class="card">
+      <h2>My Plants</h2>
+      <ul id="plantList"></ul>
+      <p class="hint">🔔 Alerts show when watering is due</p>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 GreenNest • Grow with care 🌱</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
